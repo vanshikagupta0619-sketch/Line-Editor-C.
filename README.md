@@ -2,7 +2,7 @@
 
 ## Team members
 - Vanshika Gupta — implementation and documentation
-- USN: add the correct university USN before final submission.
+- USN: R25EQ108
 
 ## Overview
 A menu-driven line editor implemented in C using a doubly linked list. Each node stores one line of text and links to its previous and next nodes.
